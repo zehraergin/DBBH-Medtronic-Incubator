@@ -1,0 +1,18 @@
+# Data and trained model: big, and rebuilt automatically by pipeline.setup()
+mitdb/
+*.joblib
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Outputs written by classify.py's command-line mode
+confusion_matrix.csv
+metrics_per_class.csv
+ds2_predictions.csv
+
+# Mac
+.DS_Store

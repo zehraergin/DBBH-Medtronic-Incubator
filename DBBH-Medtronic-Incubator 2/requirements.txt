@@ -1,0 +1,8 @@
+wfdb>=4.1
+numpy
+scipy
+pandas
+scikit-learn
+joblib
+matplotlib
+ipykernel
